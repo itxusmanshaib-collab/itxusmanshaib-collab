@@ -1,6 +1,8 @@
 <p align="center">
   <img src="./profile-banner.png" width="100%" alt="Usman Ali - Full Stack Software Engineer">
 </p>
+
+
 # Hi, I'm Usman Ali 👋
 
 ### Software Developer | Full-Stack Development | Angular | .NET
